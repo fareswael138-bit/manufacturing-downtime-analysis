@@ -1,0 +1,4 @@
+Scenario,Downtime per batch (min),Cycle per batch (min),Batches,Predicted downtime (min),Productive time (min),Unused time (min)
+Calm day,6.3,75.8,8,50.4,556.0,57.6
+Typical day,35.8,105.2,6,214.5,417.0,32.5
+Bad day,62.1,131.6,5,310.5,347.5,6.0

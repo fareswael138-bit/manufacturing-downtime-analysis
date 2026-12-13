@@ -1,0 +1,38 @@
+Batch,FactorID,Description,Operator error,Downtime (min)
+422111,2,Batch change,Yes,60
+422111,7,Machine failure,No,15
+422112,2,Batch change,Yes,20
+422112,8,Batch coding error,Yes,20
+422113,2,Batch change,Yes,50
+422114,4,Inventory shortage,No,25
+422114,6,Machine adjustment,Yes,15
+422115,10,Calibration error,Yes,24
+422117,2,Batch change,Yes,10
+422117,6,Machine adjustment,Yes,5
+422118,6,Machine adjustment,Yes,14
+422118,7,Machine failure,No,16
+422118,11,Label switch,Yes,10
+422118,12,Other,No,20
+422119,4,Inventory shortage,No,25
+422120,4,Inventory shortage,No,20
+422120,5,Product spill,Yes,15
+422120,9,Conveyor belt jam,No,17
+422121,7,Machine failure,No,15
+422122,7,Machine failure,No,25
+422123,4,Inventory shortage,No,43
+422123,7,Machine failure,No,30
+422124,5,Product spill,Yes,20
+422124,6,Machine adjustment,Yes,20
+422125,11,Label switch,Yes,10
+422125,12,Other,No,10
+422126,8,Batch coding error,Yes,44
+422127,6,Machine adjustment,Yes,23
+422128,5,Product spill,Yes,22
+422128,7,Machine failure,No,30
+422129,12,Other,No,15
+422130,2,Batch change,Yes,20
+422131,4,Inventory shortage,No,20
+422131,10,Calibration error,Yes,10
+422133,7,Machine failure,No,20
+422134,7,Machine failure,No,30
+422134,8,Batch coding error,Yes,20
